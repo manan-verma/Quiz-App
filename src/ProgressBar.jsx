@@ -1,0 +1,11 @@
+export const ProgressBar = ({ current, total }) => {
+  const percentage = total > 0 ? (current / total) * 100 : 0;
+  return (
+    <div className="w-full bg-gray-700 rounded-full h-2.5 mb-4">
+      <div
+        className="bg-sky-500 h-2.5 rounded-full transition-all duration-500"
+        style={{ width: `${percentage}%` }}
+      ></div>
+    </div>
+  );
+};
