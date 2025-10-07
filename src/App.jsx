@@ -5,7 +5,7 @@ import { Quiz } from "./Quiz";
 import { Loader } from "./Loader";
 
 export const callGeminiAPI = async (prompt, generationConfig = {}) => {
-  const apiKey = "AIzaSyDn_3_AJZL2fPrba1ksYyJkhVebTWodeEk"; // Left empty, will be handled by the environment
+  const apiKey = ""; // Left empty, will be handled by the environment
   const apiUrl = `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=${apiKey}`;
 
   const payload = {
